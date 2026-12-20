@@ -66,15 +66,68 @@ public class problems {
    /*
    Take a product's price and quantity as input and print the total bill.
    */
+    // Scanner sc = new Scanner(System.in);
+    // System.out.println("Enter price : ");
+    // double price = sc.nextDouble();
+    // System.out.println("Enter quantity : ");
+    // int quantity = sc.nextInt();
+
+    // double Totalbill = price*quantity;
+
+    // System.out.println("Total bill = "+ Totalbill);
+
+
+    // sc.close();
+
+    //condition 
+    //problem no 5
+    /*
+    Make a calculator. Take 2 numbers (a & b) from the user and an operation as follows :
+    1 : + (Addition) a+b
+    2 : - (subtraction) a-b
+    3 : * (multiplication) a*b
+    4 : / (division) a/b
+    5 : % (modulo or remainder) a%b
+    calculate the result according to the operation given and display it to the user.
+
+    */
+   
+    //problem no 6
+    /*
+    Ask the user to enter the number of the month & print the name of the month. for eg. For '1' print 'January', '2' print 
+    'February' & so on.
+    */
     Scanner sc = new Scanner(System.in);
-    int price = sc.nextInt();
-    System.out.println(" price = "+(price));
-    int quantity =sc.nextInt();
-    System.out.println(" quantity = "+(quantity));
-
-    System.out.println("Total bill = "+(price*quantity));
-
-
+    System.out.println("Enter month number (1 to 12):");
+    int month = sc. nextInt();
+    
+    switch (month){
+        case 1 : System.out.println("January");
+        break;
+        case 2 : System.out.println("February");
+        break;
+        case 3 : System.out.println("March");
+        break;
+        case 4 : System.out.println("April");
+        break;
+        case 5 : System.out.println("May");
+        break;
+        case 6 : System.out.println("June");
+        break;
+        case 7 : System.out.println("July");
+        break;
+        case 8 : System.out.println("August");
+        break;
+        case 9 : System.out.println("September");
+        break;
+        case 10 : System.out.println("October");
+        break;
+        case 11 : System.out.println("November");
+        break;
+        case 12 : System.out.println("December");
+        break;
+        default : System.out.println("Invalid month number");
+    }
     sc.close();
     }
 }
