@@ -90,44 +90,221 @@ public class problems {
     5 : % (modulo or remainder) a%b
     calculate the result according to the operation given and display it to the user.
 
-    */
+    // */
+    //     Scanner sc = new Scanner(System.in);
+    //     System.out.println("Enter first number a : ");
+    //     double a = sc.nextDouble();
+
+    //     System.out.println("Enter second number b :");
+    //     double b = sc.nextDouble();
+
+    //     System.out.println("1 : Addition (+)");
+    //     System.out.println("2 : subtraction (-)");
+    //     System.out.println("3 : multiplication (*)");
+    //     System.out.println("4 : division (/)");
+    //     System.out.println("5 : modulo (%)");
+        
+    //     System.out.println("Enter operatio : (case 1 to 5)");
+    //     int op = sc.nextInt();
+    //     switch(op){
+    //         case 1 : System.out.println("Result = "+(a+b));
+    //         break;
+    //         case 2 : System.out.println("Result = "+(a-b));
+    //         break;
+    //         case 3 : System.out.println("Result = "+(a*b));
+    //         break;
+    //         case 4 :
+    //         if(b!=0){
+    //             System.out.println("Result = "+(a/b));
+    //         }
+    //         else{
+    //             System.out.println("Cannot divide by zero");
+    //         }
+    //         break;
+    //         case 5 :
+    //         if(b!=0){
+    //             System.out.println("Result = "+(a%b));
+    //         }
+    //         else{
+    //             System.out.println("Cannot find remainder with zero");
+    //         }
+    //         break;
+    //         default : System.out.println("Invalid operation");
+    //     }
+
+    //     sc.close();
+
    
     //problem no 6
     /*
     Ask the user to enter the number of the month & print the name of the month. for eg. For '1' print 'January', '2' print 
     'February' & so on.
     */
-    Scanner sc = new Scanner(System.in);
-    System.out.println("Enter month number (1 to 12):");
-    int month = sc. nextInt();
+    // Scanner sc = new Scanner(System.in);
+    // System.out.println("Enter month number (1 to 12):");
+    // int month = sc. nextInt();
     
-    switch (month){
-        case 1 : System.out.println("January");
-        break;
-        case 2 : System.out.println("February");
-        break;
-        case 3 : System.out.println("March");
-        break;
-        case 4 : System.out.println("April");
-        break;
-        case 5 : System.out.println("May");
-        break;
-        case 6 : System.out.println("June");
-        break;
-        case 7 : System.out.println("July");
-        break;
-        case 8 : System.out.println("August");
-        break;
-        case 9 : System.out.println("September");
-        break;
-        case 10 : System.out.println("October");
-        break;
-        case 11 : System.out.println("November");
-        break;
-        case 12 : System.out.println("December");
-        break;
-        default : System.out.println("Invalid month number");
-    }
-    sc.close();
+    // switch (month){
+    //     case 1 : System.out.println("January");
+    //     break;
+    //     case 2 : System.out.println("February");
+    //     break;
+    //     case 3 : System.out.println("March");
+    //     break;
+    //     case 4 : System.out.println("April");
+    //     break;
+    //     case 5 : System.out.println("May");
+    //     break;
+    //     case 6 : System.out.println("June");
+    //     break;
+    //     case 7 : System.out.println("July");
+    //     break;
+    //     case 8 : System.out.println("August");
+    //     break;
+    //     case 9 : System.out.println("September");
+    //     break;
+    //     case 10 : System.out.println("October");
+    //     break;
+    //     case 11 : System.out.println("November");
+    //     break;
+    //     case 12 : System.out.println("December");
+    //     break;
+    //     default : System.out.println("Invalid month number");
+    // }
+    // sc.close();
+
+    // problem no 7
+    /*
+    Take a number as input and print whether it's even or odd (hint: num % 2 == 0).
+    */
+        //   Scanner sc = new Scanner(System.in);
+        //   System.out.println("Enter number = ");
+        //   int number = sc.nextInt();
+
+        //   if(number%2==0){
+        //     System.out.println("Even");
+        //   }
+        //   else{
+        //     System.out.println("Odd");
+        //   }
+        //   sc.close();
+
+        //problem no 8
+        /*
+        Take a number and print positive, negative or zero.
+        */
+    //          Scanner sc = new Scanner(System.in);
+    //          System.out.println("Enter the number : ");
+             
+    //          int number = sc.nextInt();
+             
+    //          if(number>0){
+    //             System.out.println("Positive Number");
+    //          }
+    //          else if(number<0){
+    //             System.out.println("Nagative Number");
+    //          }
+    //          else{
+    //             System.out.println("Zero");
+    //          }
+    //          sc.close();
+
+
+        // problem no 9
+        /*
+        Take marks and print the grade using else if.
+        */
+            // Scanner sc = new Scanner (System.in);
+            // System.out.println("Enter the marks :");
+            // int marks = sc.nextInt();
+
+            // if(marks>=90&& marks >=100){
+            //     System.out.println("Grade A");
+            // }
+            // else if(marks>=80){
+            //     System.out.println("Grade B");
+            // }
+            // else if(marks>=70){
+            //     System.out.println("Grade C");
+            // }
+            // else if(marks>=60){
+            //     System.out.println("Grade D");
+            // }
+            // else if(marks>=35){
+            //     System.out.println("Grade E");
+            // }
+            // else if(marks>=0){
+            //     System.out.println("Fail");
+            // }
+            // else{
+            //     System.out.println("Invalid marks");
+            // }
+
+            // sc.close();
+
+
+            //problem no 10
+            /*
+            find the largest of 3 number.
+            */
+        //    Scanner sc = new Scanner (System.in);
+           
+        //    System.out.println("Enter first number : ");
+        //    int a = sc.nextInt();
+
+        //    System.out.println("Enter second number :");
+        //    int b = sc.nextInt();
+
+        //    System.out.println("Enter third number :");
+        //    int c = sc.nextInt();
+
+        //    if(a>=b&&a>=c){
+        //     System.out.println("Largest number ="+a);
+        //    }
+        //    else if(b>=a&&b>=c){
+        //     System.out.println("Largest number ="+b);
+        //    }
+        //    else{
+        //     System.out.println("Largest number ="+c);
+        //    }
+        //    sc.close();
+
+        // problem no 11
+        /*
+        Make a calculator with switch: input two numbers and an operator + - * /, then print the answer. 
+        (Read the operator with sc.next().charAt(0).)
+        */
+
+        Scanner sc = new Scanner(System.in);
+        
+
+        System.out.println("Enter first number : 'A'");
+        double A = sc.nextDouble();
+
+        System.out.println("enter second number : 'B'");
+        double B = sc.nextDouble();
+
+        System.out.println("Enter operator (+ , - , * , / :)");
+
+        char op = sc.next().charAt(0);
+
+        switch (op) {
+            case '+' : System.out.println("Answer = "+(A+B));
+            break;
+            case '-' : System.out.println("Answer = "+(A-B));
+            break;
+            case '*' : System.out.println("Answer = "+(A*B));
+            break;
+            case '/' :
+            if(B!=0){
+                System.out.println("Answer = "+(A/B));
+            }
+            else{
+                System.out.println("Cannot divide by zero");
+            }        
+            break;
+            default : System.out.println("Invalid operator");
+        }
+        sc.close();
     }
 }
