@@ -3,14 +3,15 @@ import java.util.Scanner;
 public class condition {
     public static void main(String args[]){
         Scanner sc = new Scanner(System.in);
+         // //if else  adult or not adult
         // int age = sc.nextInt();
-        // //if else  adult or not adult
+       
         // if(age>18){
         //     System.out.println("adult");
         // }
         // else{
         //     System.out.println("not adult");
-
+        //}
         //even  and odd number
         // int x =sc.nextInt();
         // if(x%2==0){

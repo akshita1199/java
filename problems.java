@@ -275,36 +275,194 @@ public class problems {
         (Read the operator with sc.next().charAt(0).)
         */
 
-        Scanner sc = new Scanner(System.in);
+        // Scanner sc = new Scanner(System.in);
         
 
-        System.out.println("Enter first number : 'A'");
-        double A = sc.nextDouble();
+        // System.out.println("Enter first number : 'A'");
+        // double A = sc.nextDouble();
 
-        System.out.println("enter second number : 'B'");
-        double B = sc.nextDouble();
+        // System.out.println("enter second number : 'B'");
+        // double B = sc.nextDouble();
 
-        System.out.println("Enter operator (+ , - , * , / :)");
+        // System.out.println("Enter operator (+ , - , * , / :)");
 
-        char op = sc.next().charAt(0);
+        // char op = sc.next().charAt(0);
 
-        switch (op) {
-            case '+' : System.out.println("Answer = "+(A+B));
-            break;
-            case '-' : System.out.println("Answer = "+(A-B));
-            break;
-            case '*' : System.out.println("Answer = "+(A*B));
-            break;
-            case '/' :
-            if(B!=0){
-                System.out.println("Answer = "+(A/B));
-            }
-            else{
-                System.out.println("Cannot divide by zero");
-            }        
-            break;
-            default : System.out.println("Invalid operator");
+        // switch (op) {
+        //     case '+' : System.out.println("Answer = "+(A+B));
+        //     break;
+        //     case '-' : System.out.println("Answer = "+(A-B));
+        //     break;
+        //     case '*' : System.out.println("Answer = "+(A*B));
+        //     break;
+        //     case '/' :
+        //     if(B!=0){
+        //         System.out.println("Answer = "+(A/B));
+        //     }
+        //     else{
+        //         System.out.println("Cannot divide by zero");
+        //     }        
+        //     break;
+        //     default : System.out.println("Invalid operator");
+        // }
+        // sc.close();
+
+        //loop
+        //problem no 12
+        /*
+        Print all even numbers till n.
+        */
+    //    Scanner sc = new Scanner (System.in);
+    //    System.out.println("Enter n : ");
+    //    int n = sc.nextInt();
+    //    for(int i=0; i<=n; i++){
+    //     if(i%2==0){
+    //     System.out.println(i);
+    //     }
+    //    }
+    //    sc.close();
+
+    //problem no 13
+    /*
+    Make a menu driven program. the user can enter 2 numbers, either 1 or 0.
+    if the user enters 1 then keep taking input from the user for a student's marks(out of 100).
+    if they enter 0 then stop.
+    Marks <=90  = print "This is Good"
+    89>= Marks <= 60 = print "This is also Good"
+    59>= Marks >= 0 = print "This is Good as well"
+    Because marks don't matter but our effort does.
+    (hint : use do-while loop but think & understand why) 
+    */
+        
+    // Scanner sc = new Scanner(System.in);
+    // int choice;
+    // do{
+    //     System.out.println("Enter 1 to continue or o to stop :");
+    //     choice = sc.nextInt();
+
+    //     if(choice==1){
+    //         System.out.println("Enter the Marks :");
+    //         int marks = sc.nextInt();
+
+    //         if(marks>=90 && marks<=100){
+    //             System.out.println("This is Good");
+    //         }
+    //         else if (marks>=60 && marks <=89){
+    //             System.out.println("This is also Good");
+    //         }
+    //         else if(marks >=0 && marks <= 59){
+    //             System.out.println("This is Good as well");
+    //         }
+    //         else{
+    //             System.out.println("Invalid Marks");
+    //         }
+    //         System.out.println("Because marks don't matter but our effort does.");
+    //     }
+    // }
+    //     while(choice==1);
+    //     System.out.println("program stopped");
+    
+    // sc.close();
+
+    //problem no 14
+    /*
+    print if a number is prime or not (input n from the user).
+    */
+
+    // Scanner sc = new Scanner (System.in);
+    // System.out.println("Enter a number : ");
+    // int n = sc.nextInt();
+    // int count=0;
+    // for(int i=1; i<=n; i++){
+    //     if(n%i==0){
+    //         count++;
+    //     }
+    // }
+    // if(count==2){
+    //     System.out.println("Prime Number");
+    // }
+    // else{
+    //     System.out.println("Not Prime Number");
+    // }
+    // sc.close();
+
+    //problem no 14
+    /*
+    Print numbers from 1 to 10 using a for loop.
+    */
+        // for(int i=1; i<=10; i++){
+        //     System.out.println(i);
+        // }
+    // problem no 15
+    /*
+    Print numbers from 10 down to 1 (hint: i--).
+    */
+        // for(int i=10; i>=1; i--){
+        //     System.out.println(i);
+        // }
+
+        //problem no 16
+        /*
+        Print the sum of numbers from 1 to n (n is input).
+        */
+    //    Scanner sc = new Scanner(System.in);
+    //    int sum =0;
+    //    System.out.println("Enter a n : ");
+    //    int n = sc.nextInt();
+    //    for(int i=0; i<=n; i++){
+    //     sum = sum + i;
+    //    }
+    //    System.out.println(sum);
+    //    sc.close();
+
+       //problem no 17
+       /*
+       Print the multiplication table of a number (5 x 1 = 5 ...).
+       */
+
+    //    Scanner sc = new Scanner (System.in);
+    //    System.out.println("Enter the n");
+    //    int n = sc.nextInt();
+    //    for(int i=1; i<=10; i++){
+    //     System.out.println(n+"*"+i+"="+(n*i));
+    //    }
+       
+    //    sc.close();
+
+       //problem no 18
+       /*
+       Keep taking numbers as input until the user enters 0, then print their total (use while).
+       */
+
+    //    Scanner sc = new Scanner (System.in);
+    //    int sum =0;
+    //    int num;
+    //     System.out.println("Enter a number : ");
+    //     num = sc.nextInt();
+
+    //     while(num!=0){
+    //         sum =sum+num;
+    //         System.out.println("Enter a number :");
+    //         num = sc.nextInt();
+    //     }
+    //     System.out.println("Total sum = "+ sum);
+    //    sc.close();
+
+    // problem no 19
+    /*
+    Count the digits in a number like 12345 (hint: keep dividing by 10).
+    */
+        Scanner sc = new Scanner (System.in);
+        System.out.println("Enter a number : ");
+        int n = sc.nextInt();
+
+        int count =0;
+        while(n!=0){
+            n=n/10;
+            count++;
         }
+        System.out.println("Total digits = "+ count);
         sc.close();
     }
 }
+
