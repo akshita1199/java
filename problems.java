@@ -452,17 +452,212 @@ public class problems {
     /*
     Count the digits in a number like 12345 (hint: keep dividing by 10).
     */
-        Scanner sc = new Scanner (System.in);
-        System.out.println("Enter a number : ");
-        int n = sc.nextInt();
+        // Scanner sc = new Scanner (System.in);
+        // System.out.println("Enter a number : ");
+        // int n = sc.nextInt();
 
-        int count =0;
-        while(n!=0){
-            n=n/10;
-            count++;
-        }
-        System.out.println("Total digits = "+ count);
-        sc.close();
+        // int count =0;
+        // while(n!=0){
+        //     n=n/10;
+        //     count++;
+        // }
+        // System.out.println("Total digits = "+ count);
+        // sc.close();
+
+        // pattern
+        //problem no 20
+        /*print a solid rhombus  n=5
+            *****
+           *****
+          *****
+         *****
+        *****
+        */ 
+
+        //  Scanner sc = new Scanner (System.in);
+        // System.out.println("Enter a number : ");
+        //  int n = sc.nextInt();
+        //  for(int i=1; i<=n; i++){
+        //     // space
+        //     for(int j=1; j<=n-i; j++){
+        //         System.out.print(" ");
+        //     }
+        //     // *
+        //     for(int j=1; j<=n; j++){
+        //         System.out.print("*");
+        //     }
+        //     System.out.println();
+        //  }
+        //  sc.close();
+
+        //problem no 21
+        /* print a number pyramid n=5
+            1
+           2 2
+          3 3 3
+         4 4 4 4
+        5 5 5 5 5
+         */
+
+        //  Scanner sc = new Scanner (System.in);
+        //  System.out.println("Enter a number : ");
+        //  int n = sc.nextInt();
+         
+        //  for(int i=1; i<=n; i++){
+        //     //space
+        //     for(int j=1; j<=n-i; j++){
+        //         System.out.print(" ");
+        //     }
+        //     // num (i) + space
+        //     for(int j=1; j<=i; j++){
+        //         System.out.print(i+" ");
+        //     }
+        //     System.out.println();
+        //  }
+        //  sc.close();
+
+        //problem no 22
+        /* print a palindromic number pyramid. n=5
+            1
+           212
+          32121
+         4321234
+        543212345         
+        */
+        // Scanner sc = new Scanner (System.in);
+        // System.out.println("Enter a number : ");
+        //  int n = sc.nextInt();
+         
+        //  for(int i=1; i<=n; i++){
+        //     // space
+        //     for(int j=1; j<=n-i; j++){
+        //         System.out.print(" ");
+        //     }
+        //     //first part number
+        //     for(int j=i; j>=1; j--){
+        //         System.out.print(j);
+        //     }
+        //     // second part number
+        //     for(int j=2; j<=i; j++){
+        //         System.out.print(j);
+        //     }
+        //     System.out.println();
+        //  }
+         
+        //  sc.close();
+
+        // problem no 23
+        /* print a hollow butterfly  n=5
+         *            *
+         **          **
+         * *        * *
+         *   *    *   *
+         *    * *     *
+         *    * *     *
+         *   *    *   *
+         * *        * *
+         **          **
+         *            *
+        // */
+
+         
+        //   Scanner sc = new Scanner (System.in);
+        //   System.out.println("Enter a number : ");
+        //   int n = sc.nextInt();
+           
+        //   // first part
+        //   for(int i=1; i<=n; i++){
+        //     // * print
+        //     for(int j=1; j<=i; j++){
+        //         if(j==1 || j==i){
+        //             System.out.print("*");
+        //         }
+        //         else{
+        //             System.out.print(" ");
+        //         }
+        //     }
+        //     // space print
+        //     for(int j=1; j<=2*(n-i); j++){
+        //         System.out.print(" ");
+        //     }
+        //     // * print
+        //     for(int j=1; j<=i; j++){
+        //         if(j==1 || j==i){
+        //             System.out.print("*");
+        //         }
+        //         else{
+        //             System.out.print(" ");
+        //         }
+        //     }
+        //     System.out.println();
+        //   }
+        //    // second part
+        //   for(int i=n; i>=1; i--){
+        //     // * print
+        //     for(int j=1; j<=i; j++){
+        //         if(j==1 || j==i){
+        //             System.out.print("*");
+        //         }
+        //         else{
+        //             System.out.print(" ");
+        //         }
+        //     }
+        //     // space print
+        //     for(int j=1; j<=2*(n-i); j++){
+        //         System.out.print(" ");
+        //     }
+        //     // * print
+        //     for(int j=1; j<=i; j++){
+        //         if(j==1 || j==i){
+        //             System.out.print("*");
+        //         }
+        //         else{
+        //             System.out.print(" ");
+        //         }
+        //     }
+        //     System.out.println();
+        //   }
+
+        //   sc.close();
+
+        //problem no 24
+        /* print a hollow rhombus n=5
+           *****
+          *   *
+         *   *
+        *   *
+       ***** 
+        */
+    //    Scanner sc = new Scanner (System.in);
+    //    System.out.println("Enter a number : ");
+    //    int n = sc.nextInt();
+       
+    //    for(int i=1; i<=n; i++){
+    //     //space print
+    //     for(int j=1; j<=n-i; j++){
+    //         System.out.print(" ");
+    //     }
+    //     // * + space print
+    //     for(int j=1; j<=n; j++){
+    //         if(i==1 ||j==1 || i==n || j==n){
+    //             System.out.print("*");
+    //         }
+    //         else{
+    //             System.out.print(" ");
+    //         }
+    //     }
+    //     System.out.println();
+    //    }
+    //    sc.close();
+
+    // problem no 25
+    /*  print pascal's triangle. n=5
+             1            
+            1 1
+           1 2 1
+          1 3 3 1
+         1 4 6 4 1
+    */
     }
 }
 
