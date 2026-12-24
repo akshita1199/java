@@ -1,6 +1,154 @@
 import java.util.Scanner;
 
+
 public class problems {
+    //function
+    // problem no 28
+    // public static boolean prime(int n){
+    //     if(n<=1){
+    //         return false;
+    //     }
+    //     for(int i=2; i<n; i++){
+    //         if(n%i==0){
+    //             return false;
+    //         }
+    //     }
+    //     return true;
+    // }
+
+    // problem no 29
+    // public static boolean EvenOrOdd(int n){
+    //     if(n%2==0){
+    //         return true;
+    //     }
+    //     else{
+    //         return false;
+    //     }
+    // }
+
+    // problem no 30
+    // public static void Table(int n){
+    //     for(int i=1; i<=10; i++){
+    //         System.out.println(n +"*"+i+"="+(n*i));
+    //     }
+    
+    // }
+
+    // problem no 31
+    // public static int AverageOfNumber(int a,int b, int c){
+    //     int sum =(a + b +c)/3;
+    //     return sum;
+
+    // }
+
+    // problem no 32
+    // public static void OddNumberSum(int n){
+    //     int sum =0;
+    //     for(int i=1; i<=n; i++){
+    //     if(i%2!=0){
+    //         sum = sum +i;
+    //     }
+    // }
+    // System.out.println("Sum of Odd Number = "+ sum);
+    // }
+
+    // problem no 33
+    // public static int greaterNumber(int a ,int b){
+    //     if(a>b){
+    //         return a;
+    //     }
+    //     else{
+    //         return b;
+    //     }
+    // } 
+
+    // problem no 34
+    // public static double circumference(double r){
+    //     double c = 2 * 3.14 * r;
+    //     return c;
+    // }
+
+    // problem no 35
+    // public static boolean EligibleToVote(int age){
+    //     if(age>18){
+    //         return true;
+    //     }
+    //     else{
+    //         return false;
+    //     }
+    // }
+
+    // problem no 36
+    // public static void Infiniteloop(){
+    //     do{
+    //         System.out.println("Hello world");
+    //     }
+    //     while(true);
+    // }
+
+    // problem no 37
+    // public static void CountNumbers(){
+    //     Scanner sc = new Scanner(System.in);
+    //     int positive = 0;
+    //     int negative = 0;
+    //     int zero = 0;
+    //     char choice;
+
+    //     do{
+    //         System.out.println("Enter Number :");
+    //         int num = sc.nextInt();
+
+    //         if(num>0){
+    //             positive++;
+    //         }
+    //         else if(num<0){
+    //             negative++;
+    //         }
+    //         else{
+    //             zero++;
+    //         }
+    //         System.out.println("Do you want to Continue? (YES/NO) : ");
+    //         choice =sc.next().charAt(0);
+    //     }
+    //     while(choice =='Y' || choice =='y');
+    //     System.out.println("Positive numbers = "+ positive);
+    //     System.out.println("Negative Number  = "+ negative);
+    //     System.out.println("Zero = " + zero);
+    //     sc.close();
+    // }
+
+    // problem no 38
+    // public static int Power(int x,int n){
+    //     int result = 1;
+    //     for(int i=1; i<=n; i++){
+    //         result = result*x;
+    //     }
+    //     return result; 
+    // }
+
+    // problem no 39
+    // public static int GrastestCommonDivisor(int a, int b){
+    //     int gcd =1;
+    //     for(int i=1; i<=a&&i<=b; i++){
+    //         if(a%i==0 && b%i==0){
+    //             gcd=i;
+    //         }
+    //     }
+    //     return gcd;
+    // }
+
+    // problem no 40
+    public static void fibonacciseries(int n){
+        int a=0;
+        int b=1;
+
+        for(int i=1; i<=n; i++){
+            System.out.println(a+" ");
+            int next = a+b;
+            a=b;
+            b = next;
+        }
+    }
     public static void main(String[] args) {
      //problem no 1
      /*
@@ -658,6 +806,255 @@ public class problems {
           1 3 3 1
          1 4 6 4 1
     */
-    }
+
+    //   Scanner sc = new Scanner (System.in);
+    //   System.out.println("Enter n : ");
+    //   int n = sc.nextInt();
+      
+    //   for(int i=0; i<n; i++){
+    //     //space print
+    //     for(int j=1; j<=n-i; j++){
+    //         System.out.print(" ");
+    //     }
+    //     //num + space print
+    //     int num =1;
+    //     for(int j=0; j<=i; j++){
+    //         System.out.print(num + " ");
+            
+    //         num = num*(i-j)/(j+1);
+    //     }
+
+    //     System.out.println();
+    //   }
+    //   sc.close();
+
+    // problem no 26
+    /* print half pyramid. n=5
+            1
+          1   2
+        1   2   3
+     1    2    3  4
+    1   2   3    4  5
+    
+    */
+
+    // Scanner sc= new Scanner (System.in);
+    // System.out.println("Enter n :");
+    // int n = sc.nextInt();
+    
+    // for(int i=1; i<=n; i++){
+    //     //space print
+    //     for(int j=1; j<=n-i; j++){
+    //         System.out.print(" ");
+    //     }
+    //     //num + space print
+    //     int num = 1;
+    //     for(int j=1; j<=i; j++){
+    //         System.out.print(num+" ");
+    //         num++;
+    //     }
+    //     System.out.println();
+    // }
+    //     sc.close();
+
+    //problem no 27
+    /* print inverted half pyramid. n=4
+     1 1 1 1 
+      2 2 2
+       3 3
+        4
+    
+    */
+    //   Scanner sc = new Scanner(System.in);
+    //   System.out.println("Enter n :");
+    //   int n= sc.nextInt();
+
+    //   for(int i=1; i<=n; i++){
+    //     //space print
+    //     for(int j=1; j<=i; j++){
+    //         System.out.print(" ");
+    //     }
+    //     //num + space print
+    //     for(int j=n; j>=i; j--){
+    //         System.out.print(i+" ");
+    //     }
+    //         System.out.println();
+    //   }
+    //   sc.close();
+
+    // function
+    // problem no 28
+    /*
+    Make a function to check if a number is prime or not.
+     */
+    // Scanner sc = new Scanner(System.in);
+    // System.out.println("Enter n : ");
+    // int n= sc.nextInt();
+
+    // if(prime(n)){
+    //     System.out.println("Prime Number");
+    // }
+    // else{
+    //     System.out.println("Not Prime Number");
+    // }
+
+    // sc.close();
+
+    // problem no 29
+    /*
+    Make a function to check if a given number n is even or not.
+    */
+//    Scanner sc = new Scanner(System.in);
+//    System.out.println("Enter n :");
+//    int n = sc.nextInt();
+
+//    if(EvenOrOdd(n)){
+//     System.out.println("Even number");
+//    }
+//    else{
+//     System.out.println("Odd number");
+//    }
+
+//    sc.close();
+
+    // problem no 30
+    /*
+    Make a function to print the table of a given number n.
+    */
+    // Scanner sc = new Scanner(System.in);
+    // System.out.println("Enter n :");
+    // int n = sc.nextInt();
+
+    // System.out.println("Table of n : ");
+    // Table(n);
+
+    // sc.close();
+
+    // problem no 31
+    /*
+    Enter 3 number from the user & make a function to print their average.
+    */
+//    Scanner sc = new Scanner(System.in);
+//    System.out.println("Enter First number(a) :");
+//    int a = sc.nextInt();
+//    System.out.println("Enter Second number(b) : ");
+//    int b = sc.nextInt();
+//    System.out.println("Enter Third number(c) : ");
+//    int c = sc.nextInt();
+//      int sum =AverageOfNumber(a, b, c);
+//     System.out.println("average of number = " + sum );
+   
+//    sc.close();
+
+// problem no 32
+/*
+Write a function to print the sum of all odd numbers from 1 to n.
+*/
+//    Scanner sc = new Scanner(System.in);
+//    System.out.println("Enter num :");
+//    int n = sc.nextInt();
+
+//    OddNumberSum(n);  //call to function
+//     sc.close(); 
+
+//problem no 33
+/*
+Write a function which takes 2 numbers and return the greater of those two.
+*/
+    // Scanner sc = new Scanner(System.in);
+    // System.out.println("Enter a :");
+    // int a = sc.nextInt();
+    // System.out.println("Enter b :");
+    // int b = sc.nextInt();
+    // int result = greaterNumber(a, b);
+    // System.out.println("Greater number = "+ result);
+
+    // sc.close();
+
+    // problem no 34
+    /*
+    Write a function that takes in a radius as input and return if that circumference of a circle.
+    */
+        // Scanner sc = new Scanner(System.in);
+        // System.out.println(" Enter r : ");
+        // double r = sc.nextDouble();
+        // double result = circumference(r); // call to function
+        // System.out.println("Circle circumference = " + result);
+        // sc.close();
+
+        // problem no 35
+        /*
+        Write a function that takes in age as input and return if that person is eligible to vote or not. A person of Age > 18
+        is  eligible to vote.
+        */
+    //    Scanner sc = new Scanner(System.in);
+    //    System.out.println("Enter Age :");
+    //    int age = sc.nextInt();
+    //     if(EligibleToVote(age)){
+    //     System.out.println("Eligible To Vote");
+    //     }
+    //     else{
+    //         System.out.println("Not Eligible To Vote");
+    //     }
+
+    //    sc.close();
+
+    // problem no 36
+    /* 
+    Write an infinite loop using do while condition.
+    */
+    // Infiniteloop(); //call to function
+    
+    // problem no 37
+    /*
+    Write a pragram to enter the number till the user wants and at the end it should display the count of positive , negative
+    and zeros entered.
+     */
+    // CountNumbers();
+
+    //problem no 38
+    /*
+    Two numbers entered by the user, X and n. Write a function to find the value of one number raised to the power of another
+    i.e.x*n
+    */
+//    Scanner sc = new Scanner(System.in);
+//    System.out.println("Enter x :");
+//    int x = sc.nextInt();
+//    System.out.println("Enter n :");
+//    int n = sc.nextInt();
+
+//    int ans = Power(x, n);
+//    System.out.println("Answer = "+ ans);
+//    sc.close();
+
+    // problem no 39
+    /*
+    Write a function that calculates the Greatest common Divisor of 2 numbers.
+    */
+//    Scanner sc = new Scanner(System.in);
+//     System.out.println("Enter a :");
+//      int a = sc.nextInt();
+//     System.out.println("Enter b :");
+//     int b = sc.nextInt();
+
+//     int result =GrastestCommonDivisor(a, b);
+//     System.out.println("GCD ="+ result);
+//     sc.close();  
+
+// problem no 40
+/*
+Write a program to print fibonacci series of n terms where n is input by user : 0 1 1 2 3 5 8 13 21....
+(in the fibonacci series, a number is the sum of previous 2 numbers that came before it.)
+*/
+
+    Scanner sc = new Scanner(System.in);
+     System.out.println("Enter n :");
+      int n = sc.nextInt();
+
+      fibonacciseries(n); //call to function
+      
+      sc.close();     
+
+}
 }
 
