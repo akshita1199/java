@@ -138,17 +138,71 @@ public class problems {
     // }
 
     // problem no 40
-    public static void fibonacciseries(int n){
-        int a=0;
-        int b=1;
+    // public static void fibonacciseries(int n){
+    //     int a=0;
+    //     int b=1;
 
-        for(int i=1; i<=n; i++){
-            System.out.println(a+" ");
-            int next = a+b;
-            a=b;
-            b = next;
-        }
-    }
+    //     for(int i=1; i<=n; i++){
+    //         System.out.println(a+" ");
+    //         int next = a+b;
+    //         a=b;
+    //         b = next;
+    //     }
+    // }
+
+    //problem no 41
+    // public static void printTable(int n){
+    //     for(int i=1; i<=10; i++){
+    //         System.out.println(n +"*"+i +"="+(n*i));
+    //     }
+    // }
+
+    // problem no 42
+    // public static int printsquare(int n){
+    //     return n*n;
+    //         }
+
+    //problem no 43
+    // public static boolean isEven(int num){
+    //     if(num%2==0){
+    //         return true;
+    //     }
+    //     else{
+    //         return false;
+    //     }
+    // }
+
+    //problem no 44
+    // public static void factorial(int num){
+    //     int factorial =1;
+    //     for(int i=1; i<=num; i++){
+    //         factorial = factorial*i;
+    //     }
+    //     System.out.println(factorial);
+    // }
+
+    //problem no 45
+    // public static boolean isprime(int num){
+        
+    //     if(num<=2){
+    //         return false;
+    //     }
+    //     for(int i=2;i*i<=num; i++){
+    //     if(num%i==0){
+    //         return false;
+    //     }
+    // }
+    //     return true;
+    // }
+
+    // problem no 46
+    // public static double isAverage(int a, int b, int c){
+    //     double sum = (a+b+c)/3;
+    //     return sum;
+    // }
+        
+
+
     public static void main(String[] args) {
      //problem no 1
      /*
@@ -1047,14 +1101,261 @@ Write a program to print fibonacci series of n terms where n is input by user : 
 (in the fibonacci series, a number is the sum of previous 2 numbers that came before it.)
 */
 
-    Scanner sc = new Scanner(System.in);
-     System.out.println("Enter n :");
-      int n = sc.nextInt();
+    // Scanner sc = new Scanner(System.in);
+    //  System.out.println("Enter n :");
+    //   int n = sc.nextInt();
 
-      fibonacciseries(n); //call to function
+    //   fibonacciseries(n); //call to function
       
-      sc.close();     
+    //   sc.close(); 
+    
+    //problem no 41
+    /*
+    Write printTable(int n) that prints the multiplication table of n.
+    */
+//    Scanner sc = new Scanner(System.in);
+//    System.out.println("Enter n :");
+//    int n = sc.nextInt(); 
+//    printTable(n); //call to function
+//    sc.close();
 
+     //problem no 42
+     /*
+     Write int square(int n) that returns n * n.
+     */
+    // Scanner sc = new Scanner(System.in);
+    // System.out.println("Enter n :");
+    // int n=sc.nextInt();
+    // System.out.println("n*n = "+printsquare(n));
+    
+    // sc.close();
+
+    //problem no 43
+    /*
+    Write boolean isEven(int n) that returns true if n is even.
+    */
+//    Scanner sc = new Scanner(System.in);
+//    System.out.println("Enter num : ");
+//    int num = sc.nextInt();
+
+//    System.out.println("Even number = "+ isEven(num));
+//    sc.close();
+
+   // problem no 44
+   /*
+   Write int factorial(int n), for example 5! = 5 x 4 x 3 x 2 x 1 = 120.
+   */
+    // Scanner sc = new Scanner(System.in);
+    // System.out.println("Enter n :");
+    // int n = sc.nextInt();
+    // System.out.println("Factorial = ");
+    // factorial(n); //call to function
+    
+
+    // problem no 45
+    /*
+    Write boolean isPrime(int n), then use it to print all primes from 1 to 50.
+    */
+//    Scanner sc = new Scanner(System.in);
+//    System.out.println("Enter num :");
+//     int num = sc.nextInt();
+    
+    
+//     for(int i=1; i<=num; i++){
+//         if(isprime(i)){
+//             System.out.print(i+" ");
+//         }
+//     }
+//     sc.close();
+
+//problem no 46
+/*
+Write double average(int a, int b, int c).
+*/
+    // Scanner sc = new Scanner(System.in);
+    // System.out.println("Enter a :");
+    // int a = sc.nextInt();
+    // System.out.println("Enter b :");
+    // int b = sc.nextInt();
+    // System.out.println("Enter c :");
+    // int c = sc.nextInt();
+
+    // double sum =isAverage(a, b, c);
+    // System.out.println("Average is = "+sum);
+
+    // sc.close();
+    
+
+
+    // array  problem
+    //problem no 47
+    /*
+    Take an array of names as input from the user and print them on the screen.
+    */
+    // Scanner sc = new Scanner(System.in);
+    // System.out.println("Enter Size :");
+    // int size = sc.nextInt();
+    // String name[]= new String[size];
+    
+    // //input
+    // for(int i=0; i<size; i++){
+    //     System.out.println("Enter name :");
+    //     name[i] = sc.next();
+    // }
+    // //output
+    // for(int i=0; i<name.length; i++){
+    //     System.out.println("Name : "+ (i+1)+" " +"is : "+ name[i]);
+    // }
+    // sc.close();
+
+    //problem no 48
+    /*
+    Find the maximum & minimum number in an array of integers.
+    */
+//    Scanner sc = new Scanner(System.in);
+//    System.out.println("Enter size : ");
+//    int size = sc.nextInt();
+
+//    int numbers[] = new int[size];
+
+//    //input
+//    System.out.println("Enter number :");
+//    for (int i=0; i<size; i++){
+//     numbers[i]=sc.nextInt();
+//    }
+
+//    int max = Integer.MIN_VALUE;
+//    int min = Integer.MAX_VALUE;
+
+//    for(int i=0; i<numbers.length; i++){
+//         if(numbers[i]<min){
+//             min= numbers[i];        
+//         }
+   
+//         if(numbers[i]>max){
+//             max=numbers[i];
+//         }
+//     }
+//         System.out.println("Largest number is : "+ max);
+//         System.out.println("Smallest number is : "+ min);
+//    sc.close();
+
+// problem no 49
+/*
+Take an array of numbers as input and check if it is an array sorted in ascending order.
+E.g :{1,2,4,7} is sorted in ascending order.
+     {3,4,6,2} is not sorted in ascending order.
+*/
+// Scanner sc = new Scanner(System.in);
+// System.out.println("Enter size :");
+// int size = sc.nextInt();
+
+// int numbers[] = new int[size];
+ 
+// //input
+// System.out.println("Enter number :");
+// for(int i=0; i<size; i++){
+//     numbers[i]=sc.nextInt();
+// }
+// boolean isAscending = true;
+// for(int i=0; i<numbers.length-1; i++){
+//     if(numbers[i]>numbers[i+1]){
+//         isAscending = false;
+//     }
+// }
+// if(isAscending){
+//     System.out.println("The array is sorted in ascending order");
+// }
+// else{
+//     System.out.println("The array is not sorted in ascending order");
+// }
+// sc.close();
+
+// twoDarray
+//problem no 50
+/*
+print the spiral order matrix as output for a given matrix of numbers.
+// */
+// Scanner sc = new Scanner(System.in);
+// System.out.println("Enter rows :");
+// int rows = sc.nextInt();
+// System.out.println("Enter columns :");
+// int cols = sc.nextInt();
+
+// int numbers[][] = new int[rows][cols];
+
+// //input
+// for(int i=0; i<rows; i++){
+//     for(int j=0; j<cols; j++){
+//         numbers[i][j]=sc.nextInt();
+//     }
+// }
+// int rowstart =0;
+// int rowend =rows-1;
+// int colstart =0;
+// int colend =cols-1;
+ 
+// //spiral order
+// while(rowstart<=rowend && colstart<=colend){
+//     //1.top row
+//     for(int j=colstart; j<=colend; j++){
+//         System.out.print(numbers[rowstart][j]+" ");
+//     }
+//     rowstart++;
+
+//     //2.right column
+//     for(int i=rowstart; i<=rowend; i++){
+//         System.out.print(numbers[i][colend]+" ");
+//     }
+//     colend--;
+
+//     //3.bottom row
+//     if(rowstart<=rowend){
+//         for(int j=colend; j>=colstart; j--){
+//             System.out.print(numbers[rowend][j]+" ");
+//         }
+//         rowend--;
+
+//     //4.left column
+//     if(colstart<=colend){
+//         for(int i=rowend; i>=rowstart; i--){
+//             System.out.print(numbers[i][colstart]+" ");
+//         }
+
+//     }
+//     colstart++;
+//     }
+// }
+
+// sc.close();
+
+//problem no 51
+/*
+for a given matrix of N*M, print its transpose.
+*/
+// Scanner sc = new Scanner(System.in);
+// System.out.println("Enter rows :");
+// int rows = sc.nextInt();
+// System.out.println("Enter columns :");
+// int cols = sc.nextInt();
+
+// int numbers[][] = new int[rows][cols];
+
+// //input
+// for(int i=0; i<rows; i++){
+//     for(int j=0; j<cols; j++){
+//         numbers[i][j] = sc.nextInt();
+//     }
+// }
+// //transforms
+// for(int j=0; j<cols; j++){
+//     for(int i=0; i<rows; i++){
+//         System.out.print(numbers[i][j]+" ");
+//     }
+//     System.out.println();
+// }
+
+// sc.close();
 }
 }
 
