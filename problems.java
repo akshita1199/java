@@ -1356,6 +1356,227 @@ for a given matrix of N*M, print its transpose.
 // }
 
 // sc.close();
+
+//problem no 52
+/*
+Find the smallest number
+*/
+// Scanner sc = new Scanner(System.in);
+// System.out.println("Enter size :");
+// int size = sc.nextInt();
+// int number[]=new int[size];
+// //input
+// System.out.println("Enter element : ");
+// for(int i=0; i<size; i++){
+//     number[i]=sc.nextInt();
+// }
+// int min = Integer.MAX_VALUE;
+
+// //output
+// for(int i=0; i<number.length; i++){
+//     if(number[i]<min){
+//         min=number[i];
+//     }
+   
+// }
+//  System.out.println("Smallest num = "+min);
+// sc.close();
+
+// problem no 53
+/*
+Count the even numbers
+*/
+// Scanner sc= new Scanner (System.in);
+// System.out.println("Enter size : ");
+// int size = sc.nextInt();
+// int numbers[]=new int[size];
+// //input
+// System.out.println("Enter element :");
+// for(int i=0; i<size; i++){
+//     numbers[i]= sc.nextInt();
+// }
+//     int count =0;
+//     for(int i=0; i<numbers.length; i++){
+//         if(numbers[i]%2==0){
+//             count++;
+//         }
+//     }
+//     System.out.println("Total Even num :"+ count);
+//     sc.close(); 
+
+// problem no 54
+/*
+Search for a number and print its index, or -1 if it isn't there.
+*/
+// Scanner sc= new Scanner(System.in);
+// System.out.println("Enter size :");
+// int size = sc.nextInt();
+// int numbers[]=new int[size];
+
+// //input
+// System.out.println("Enter element : ");
+// for(int i=0; i<size; i++){
+//     numbers[i]=sc.nextInt();
+// }
+// System.out.println("Enter x :");
+// int x = sc.nextInt();
+// //output
+// for(int i=0; i<numbers.length; i++){
+//     if(numbers[i]==x){
+//         System.out.println("x index is ="+i);
+//     }
+// }
+// sc.close();
+
+//problem no 55
+/*
+Reverse an array
+*/
+// Scanner sc = new Scanner(System.in);
+// System.out.println("Enter size : ");
+// int size = sc.nextInt();
+ 
+// int numbers[]=new int[size];
+// //input
+// System.out.println("Enter element :");
+// for(int i=0; i<size; i++){
+//     numbers[i]=sc.nextInt();
+// }
+
+//method 1
+// //output
+// for(int i=numbers.length-1; i>=0; i--){
+//     System.out.print(numbers[i]+" ");
+// }
+// System.out.println();
+
+//method 2
+//output
+// int start=0;
+// int end = numbers.length-1;
+// while(start<end){
+//     int temp = numbers[start];
+//     numbers[start]=numbers[end];
+//     numbers[end]=temp;
+//     start++;
+//     end--;
+// }
+// System.out.println("Reversed array : ");
+// for(int i=0; i<numbers.length; i++){
+//     System.out.println(numbers[i]+" ");
+// }
+//  sc.close();
+
+//2D array
+//problem no 56
+/*
+Find the sum of all elements
+*/
+// Scanner sc = new Scanner(System.in);
+// System.out.println("Enter row :");
+// int row = sc.nextInt();
+// System.out.println("Enter column :");
+// int col = sc.nextInt();
+
+// int[][] numbers = new int[row][col];
+// //input
+//     int sum=0;
+// for(int i=0; i<row; i++){
+//     for(int j=0; j<col; j++){
+//         numbers[i][j]=sc.nextInt();
+//         sum=numbers[i][j]+sum;
+//       }
+//     }
+//      System.out.println("Sum of all elements : "+sum);
+// sc.close();
+
+// problem no 57
+/*
+Print the sum of each row
+*/
+//   Scanner sc = new Scanner(System.in);
+//   System.out.println("Enter row :");
+//   int row = sc.nextInt();
+//   System.out.println("Enter column :");
+//   int col = sc.nextInt();
+//   int numbers[][] = new int[row][col];
+   
+//     //input
+//     for(int i=0; i<row; i++){
+//          int sum=0;
+//         for(int j=0; j<col; j++) {
+//             numbers[i][j] = sc.nextInt();
+//             sum=numbers[i][j]+sum;
+//         }
+//           System.out.println("sum of  row "+(i+1)+" = "+sum);
+//     }
+  
+//     sc.close();
+
+    //problem no 58
+    /*
+    Add two matrices of the same size.
+    */
+//    Scanner sc= new Scanner(System.in);
+//    System.out.println("Enter row :");
+//    int row = sc.nextInt();
+//    System.out.println("Enter column :");
+//    int col = sc.nextInt();
+   
+//    int[][] a = new int [row][col];
+   
+//    int[][] b = new int [row][col];
+   
+//    int[][] result = new int [row][col];
+
+//    System.out.println("Enter first matrix :");
+//    for(int i=0; i<row; i++){
+//     for(int j=0; j<col; j++){
+//         a[i][j]= sc.nextInt();
+//     }
+//    }
+//     System.out.println("Enter first matrix :");
+//    for(int i=0; i<row; i++){
+//     for(int j=0; j<col; j++){
+//         b[i][j]= sc.nextInt();
+//     }
+//    } System.out.println("Enter first matrix :");
+//    for(int i=0; i<row; i++){
+//     for(int j=0; j<col; j++){
+//         result[i][j]= a[i][j]+b[i][j];
+//         System.out.print("result"+result[i][j]+" ");
+//     }
+//    }
+//    System.out.println();
+//    sc.close();
+
+   //problem no 59
+   /*
+   Print the transpose (rows become columns)
+   */
+     Scanner sc= new Scanner(System.in);
+     System.out.println("Enter row :");
+     int row = sc.nextInt();
+     System.out.println("Enter column :");
+     int col = sc.nextInt();
+
+     int numbers[][] = new int[row][col];
+     //input
+     for(int i=0; i<row; i++){
+        for(int j=0; j<col; j++){
+            numbers[i][j]=sc.nextInt();
+        }
+     }
+     //output
+     System.out.println("Transpose : ");
+     for(int j=0; j<col; j++){
+        for(int i=0; i<row; i++){
+        System.out.print(numbers[i][j]+ " ");
+        }
+        System.out.println();
+     }
+     
+     sc.close();
 }
 }
 
