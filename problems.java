@@ -1643,8 +1643,62 @@ username = "helloWorld123"
 // System.out.println("username = "+ username);
 // sc.close();
 
+//problem no 63
+/*
+Count the vowels in a word
+*/
+// Scanner sc = new Scanner(System.in);
+// System.out.println("Enter a word :");
+// String word = sc.next();
+// int count =0;
+
+// for(int i=0; i<word.length(); i++){
+//     char ch = word.charAt(i);
+//     if(ch=='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u'){
+//         count++;
+//     }
+//    }
+//  System.out.println("Total vowels = "+ count);
+//     sc.close();
+
+//problem no 64
+/*
+Check if a word is a palindrome (like "madam")
+*/
+// Scanner sc = new Scanner(System.in);
+// System.out.println("Enter a word :");   
+// String word = sc.next();
+// int start=0;
+// int end =word.length()-1;
+// int ans =0;
+// while(start<end){
+//     if(word.charAt(start)!=word.charAt(end)){
+//         ans =1;
+//         break;
+//     }
+//     start++;
+//     end--;
+// }
+// if(ans==0){
+//     System.out.println("The word is a palindrome.");
+// }
+// else{
+//     System.out.println("The word is not a palindrome.");
+// }
+// sc.close();
+
+//problem no 65
+/*
+Count the words in a sentence
+*/
+// Scanner sc = new Scanner(System.in);
+// System.out.println("Enter a sentence :");   
+// String sentence = sc.nextLine();
+// String words[] = sentence.split(" ");
+// System.out.println("Total words = "+ words.length);
+// sc.close();
 //string builder
- //problem no 63
+ //problem no 66
     /*
     Take an array of String input from the user & find the cumlutive (combined) length of all those string.
     */
@@ -1669,7 +1723,7 @@ username = "helloWorld123"
 //     System.out.println("Total length = "+ TotalLength);
 //    sc.close();
 
-   //problem no 64
+   //problem no 67
 /*
 input a string from the user.Create a new string called 'result' in which you will replace the letter 'e' in the original string with letter 'i'.
 example
@@ -1694,7 +1748,7 @@ original = "xyz"       ;  result = "xyz"
 // System.out.println("Final result  = "+ sb);
 // sc.close();
 
-//problem no 65
+//problem no 68
 /*
 input an email from the user. you have to create a username from the email by deleting the part that comes after '@'. 
 display that username to the user.
@@ -1702,22 +1756,85 @@ example
 email= "helloWorld123@gmail.com";
 username = "helloWorld123"
 */
-Scanner sc = new Scanner(System.in);
-System.out.println("Enter email :");
-String email = sc.nextLine();
- StringBuilder sb = new StringBuilder(email);
+// Scanner sc = new Scanner(System.in);
+// System.out.println("Enter email :");
+// String email = sc.nextLine();
+//  StringBuilder sb = new StringBuilder(email);
 
 
-for(int i=0; i<sb.length(); i++){
-    if(email.charAt(i)=='@'){
-        sb.delete(i,sb.length());
-        break;
-    }
+// for(int i=0; i<sb.length(); i++){
+//     if(email.charAt(i)=='@'){
+//         sb.delete(i,sb.length());
+//         break;
+//     }
     
-//     
-}
-System.out.println("username = "+sb);
-sc.close();
+// //     
+// }
+// System.out.println("username = "+sb);
+// sc.close();
+
+//problem no 69
+/*
+Reverse a word without using reverse()
+*/
+// Scanner sc = new Scanner(System.in);
+//         System.out.println("Enter a word :");
+//         String word = sc.nextLine();
+// StringBuilder sb = new StringBuilder(word);
+
+//         for(int i=0; i<sb.length()/2; i++){
+//             int front = i;
+//             int back = sb.length()-1-i;   //5-1-0=4, 5-1-1=3, 5-1-2=2
+
+//             char frontchar = sb.charAt(front);
+//             char backchar = sb.charAt(back);
+
+//             sb.setCharAt(front, backchar);
+//             sb.setCharAt(back, frontchar);
+//         }
+//         System.out.println(sb);
+//         sc.close();
+
+//problem no 70
+/*
+Remove all spaces from a sentence
+*/
+// Scanner sc = new Scanner(System.in);
+//         System.out.println("Enter a sentence :");
+//         String sentence = sc.nextLine();
+//         StringBuilder sb = new StringBuilder(sentence);
+
+//         for(int i=0; i<sb.length(); i++){
+//             if(sb.charAt(i)==' '){
+//                 sb.deleteCharAt(i);
+//                 i--;  //decrease index to check the next character after deletion
+//             }
+//         }
+//         System.out.println("Sentence without spaces : "+ sb);
+//         sc.close();
+
+//problem no 71
+/*
+Compress a word: "aaabb" becomes "a3b2"
+*/
+Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a word :");
+        String word = sc.nextLine();
+        StringBuilder sb = new StringBuilder();
+
+        for(int i=0; i<word.length(); i++){
+            int count = 1;
+            while(i<word.length()-1 && word.charAt(i)==word.charAt(i+1)){
+                count++;
+                i++;
+            }
+            sb.append(word.charAt(i));
+            if(count>1){
+                sb.append(count);
+            }
+        }
+        System.out.println("Compressed word : "+ sb);
+        sc.close();
 }
 }
 
