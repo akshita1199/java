@@ -1,5 +1,6 @@
-import java.util.*;
-public class array {
+import java.util.Scanner;
+public class arrays {
+
     public static void main(String args[]){
         // int []marks =new int[3];
         // int marks[]=new int[3];
@@ -65,3 +66,5 @@ public class array {
 
         }
 }
+
+
