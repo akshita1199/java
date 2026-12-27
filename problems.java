@@ -1554,29 +1554,170 @@ Print the sum of each row
    /*
    Print the transpose (rows become columns)
    */
-     Scanner sc= new Scanner(System.in);
-     System.out.println("Enter row :");
-     int row = sc.nextInt();
-     System.out.println("Enter column :");
-     int col = sc.nextInt();
+    //  Scanner sc= new Scanner(System.in);
+    //  System.out.println("Enter row :");
+    //  int row = sc.nextInt();
+    //  System.out.println("Enter column :");
+    //  int col = sc.nextInt();
 
-     int numbers[][] = new int[row][col];
-     //input
-     for(int i=0; i<row; i++){
-        for(int j=0; j<col; j++){
-            numbers[i][j]=sc.nextInt();
-        }
-     }
-     //output
-     System.out.println("Transpose : ");
-     for(int j=0; j<col; j++){
-        for(int i=0; i<row; i++){
-        System.out.print(numbers[i][j]+ " ");
-        }
-        System.out.println();
-     }
+    //  int numbers[][] = new int[row][col];
+    //  //input
+    //  for(int i=0; i<row; i++){
+    //     for(int j=0; j<col; j++){
+    //         numbers[i][j]=sc.nextInt();
+    //     }
+    //  }
+    //  //output
+    //  System.out.println("Transpose : ");
+    //  for(int j=0; j<col; j++){
+    //     for(int i=0; i<row; i++){
+    //     System.out.print(numbers[i][j]+ " ");
+    //     }
+    //     System.out.println();
+    //  }
      
-     sc.close();
+    //  sc.close();
+
+    //string
+    //problem no 60
+    /*
+    Take an array of String input from the user & find the cumlutive (combined) length of all those string.
+    */
+//    Scanner sc = new Scanner(System.in);
+//    System.out.println("Enter size :");
+//    int size = sc.nextInt();
+//    String array[] = new String[size];
+//    int TotalLength = 0;
+
+//    for(int i=0; i<size; i++){
+//     array[i]=sc.next();
+//     TotalLength = TotalLength + array[i].length();
+//    }
+//    System.out.println(TotalLength);
+//    sc.close();
+
+//problem no 61
+/*
+input a string from the user.Create a new string called 'result' in which you will replace the letter 'e' in the original string with letter 'i'.
+example
+original = "eabcdef"   ;  result = "iabcdef"
+original = "xyz"       ;  result = "xyz"
+// */
+// Scanner sc  = new Scanner(System.in);
+// System.out.println("Enter str :");
+// String str = sc.next();
+// String result =" ";
+
+// for(int i=0; i<str.length(); i++){
+//     if(str.charAt(i)=='e'){
+//         result = result+'i';
+//     }
+//     else{
+//         result =result+str.charAt(i);
+//     }
+// }
+// System.out.println("Final result = "+result);
+// sc.close();
+
+//problem no 62
+/*
+input an email from the user. you have to create a username from the email by deleting the part that comes after '@'. 
+display that username to the user.
+example 
+email= "helloWorld123@gmail.com";
+username = "helloWorld123"
+*/
+// Scanner sc = new Scanner(System.in);
+// System.out.println("Enter email :");
+// String email = sc.next();
+// String username = " ";
+
+// for(int i=0; i<email.length(); i++){
+//     if(email.charAt(i)=='@'){
+//         break;
+//     }
+//     else{
+//         username = username + email.charAt(i);
+//     }
+// }
+// System.out.println("username = "+ username);
+// sc.close();
+
+//string builder
+ //problem no 63
+    /*
+    Take an array of String input from the user & find the cumlutive (combined) length of all those string.
+    */
+//    Scanner sc = new Scanner(System.in);
+//    System.out.println("Enter size :");
+//    int size = sc.nextInt();
+//    String array[] = new String[size];
+    
+//    //input
+
+//    for(int i=0; i<size; i++){
+//     array[i]=sc.next();
+//   }
+//   StringBuilder sb = new StringBuilder();
+//   int TotalLength = 0;
+//   //output
+//   for(int i=0; i<size; i++){
+//     sb.append(array[i]);
+//     TotalLength = TotalLength + array[i].length();
+//   }
+//     System.out.println("Combined string = "+ sb);
+//     System.out.println("Total length = "+ TotalLength);
+//    sc.close();
+
+   //problem no 64
+/*
+input a string from the user.Create a new string called 'result' in which you will replace the letter 'e' in the original string with letter 'i'.
+example
+original = "eabcdef"   ;  result = "iabcdef"
+original = "xyz"       ;  result = "xyz"
+// */
+// Scanner sc  = new Scanner(System.in);
+// System.out.println("Enter str :");
+// String str = sc.next();
+
+// StringBuilder sb = new StringBuilder();
+
+// for(int i=0; i<str.length(); i++){
+//     if(str.charAt(i)=='e'){
+//         sb.append('i');
+//     }
+//     else{
+//         sb.append(str.charAt(i));
+//     }
+// }
+
+// System.out.println("Final result  = "+ sb);
+// sc.close();
+
+//problem no 65
+/*
+input an email from the user. you have to create a username from the email by deleting the part that comes after '@'. 
+display that username to the user.
+example 
+email= "helloWorld123@gmail.com";
+username = "helloWorld123"
+*/
+Scanner sc = new Scanner(System.in);
+System.out.println("Enter email :");
+String email = sc.nextLine();
+ StringBuilder sb = new StringBuilder(email);
+
+
+for(int i=0; i<sb.length(); i++){
+    if(email.charAt(i)=='@'){
+        sb.delete(i,sb.length());
+        break;
+    }
+    
+//     
+}
+System.out.println("username = "+sb);
+sc.close();
 }
 }
 
